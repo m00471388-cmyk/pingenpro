@@ -1,0 +1,1 @@
+ALTER TABLE api_keys ADD COLUMN IF NOT EXISTS last_reset_date date DEFAULT CURRENT_DATE;
