@@ -1,15 +1,14 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "pingen-pro",
+  "name": "pingenpro",
   "compatibility_date": "2026-09-01",
   // Serve the built website. Unknown paths load index.html so page links work.
   "assets": {
     "directory": "./dist",
     "not_found_handling": "single-page-application"
   },
-  // Your domain (must be added to the same Cloudflare account)
-  "routes": [{ "pattern": "pingen.pro", "custom_domain": true }],
   "workers_dev": true,
+  "preview_urls": false,
   "observability": { "enabled": true },
   "keep_vars": true
 }
